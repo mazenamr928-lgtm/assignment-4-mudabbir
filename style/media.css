@@ -1,0 +1,263 @@
+/* ==================== MOBILE (< 768px) ==================== */
+@media (max-width: 767px) {
+  .nav-side {
+    display: none;
+  }
+
+  .layout {
+    display: block;
+    overflow-x: clip;
+  }
+
+  .main-content {
+    width: 100%;
+    padding: 10px 12px 24px;
+    gap: 16px;
+  }
+
+  .profile {
+    width: 100%;
+    margin-top: 8px;
+    padding: 14px;
+  }
+
+  .in-profile {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .active {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .active-now {
+    width: 100%;
+  }
+
+  .active-now .border {
+    width: 100%;
+    justify-content: center;
+    padding: 6px 10px;
+  }
+
+  .ls {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .summary-cards {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .out-card {
+    padding: 18px 20px;
+  }
+
+  .cardnum {
+    font-size: 26px;
+  }
+
+  .dashboard,
+  .main-content .dashboard.d-bottom {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .right-c,
+  .dashboard.d-bottom .budget-card {
+    margin-inline-end: 0;
+  }
+
+  .transactions-card {
+    grid-column: auto;
+    padding: 14px;
+  }
+
+  .tx-header span,
+  .tx-date,
+  .tx-amount {
+    white-space: nowrap;
+  }
+
+  .bill-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .dashboard.d-bottom .budget-summary {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .dashboard.d-bottom .budget-remaining {
+    text-align: start;
+  }
+
+  .dashboard.d-bottom .budget-item-top,
+  .dashboard.d-bottom .account-row {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .dashboard.d-bottom .account-balance {
+    white-space: nowrap;
+  }
+
+  .dashboard.d-bottom .bars-chart {
+    min-height: 170px;
+    gap: 6px;
+  }
+
+  .dashboard.d-bottom .bars-pair {
+    height: 135px;
+    gap: 4px;
+  }
+
+  .dashboard.d-bottom .bar {
+    width: 12px;
+  }
+
+  .dashboard.d-bottom .payment-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .dashboard.d-bottom .flip-card {
+    min-height: 175px;
+  }
+
+  .dashboard.d-bottom .pay-number {
+    font-size: 15px;
+  }
+}
+
+/* ==================== TABLET (768px - 1199px) ==================== */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .layout {
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .nav-side {
+    display: flex;
+    position: sticky;
+    top: 0;
+    width: 72px;
+    height: 100vh;
+    padding: 16px 10px;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .nav-side .text-logo,
+  .nav-side .home-text,
+  .nav-side .icons-text,
+  .nav-side .rapid-procedures,
+  .nav-side .rapid-text {
+    display: none;
+  }
+
+  .nav-side .nav-logo,
+  .nav-side .home-in,
+  .nav-side .icons-nav,
+  .nav-side .icons-rapid {
+    justify-content: center;
+    gap: 0;
+  }
+
+  .nav-side .coin {
+    width: 44px;
+    padding: 10px;
+    margin-inline: 0;
+  }
+
+  .main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 14px 24px;
+    gap: 20px;
+  }
+
+  .profile,
+  .summary-cards,
+  .dashboard,
+  .main-content .dashboard.d-bottom {
+    width: 100%;
+  }
+
+  .summary-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .out-card {
+    padding: 18px 20px;
+  }
+
+  .cardnum {
+    font-size: 26px;
+  }
+
+  
+  .dashboard.d-top {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+    gap: 14px;
+    align-items: start;
+  }
+
+  .right-c {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-inline-end: 0;
+  }
+
+  .transactions-card {
+    grid-column: auto;
+    height: 100%;
+  }
+
+  
+  .main-content .dashboard.d-bottom {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    align-items: start;
+    grid-auto-flow: dense;
+  }
+
+  .dashboard.d-bottom .middle-c {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    height: auto;
+  }
+
+  .dashboard.d-bottom .budget-card,
+  .dashboard.d-bottom .payments-card {
+    margin-inline-end: 0;
+    height: auto;
+  }
+
+  .dashboard.d-bottom .payment-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .dashboard.d-bottom .flip-card {
+    min-height: 185px;
+    flex: none;
+  }
+}
